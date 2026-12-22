@@ -1,0 +1,16 @@
+{
+	"id": "arendeth_reactive_crafting_training_primer_recipe",
+	"name": "Craft Reactive Crafting Primer",
+	"requirements": {
+		"milestones": [],
+		"skill": 1
+	},
+	"rewards": [
+		{
+			"recipe": "arendeth_reactive_crafting_training_primer"
+		}
+	],
+	"skill_id": "core_2_adventuring",
+	"steps": [],
+	"steps_type": 0
+}

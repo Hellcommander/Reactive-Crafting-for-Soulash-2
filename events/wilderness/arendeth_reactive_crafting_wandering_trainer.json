@@ -1,0 +1,102 @@
+{
+    "id": "arendeth_reactive_crafting_wandering_trainer",
+    "name": "Field Crafter's Demonstration",
+    "category": "wilderness",
+    "flavor": "A traveling Field Crafter is offering Reactive Crafting instruction in this region. A Field Supply Merchant has brought gear and supplies for students.",
+    "icon": 0,
+    "small_icon": 0,
+    "rarity": "uncommon",
+    "trigger": {
+        "base_probability": 0.04
+    },
+    "duration": {
+        "type": "temporary",
+        "days": [
+            15,
+            30
+        ]
+    },
+    "max_per_region": 1,
+    "restrict_biomes": [
+        "hills",
+        "swamp"
+    ],
+    "effects": [
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_reactive_crafting_event_trainer",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": []
+        },
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_reactive_crafting_event_merchant",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": [],
+            "trade_list": [
+                {
+                    "id": "347",
+                    "amount": 2
+                },
+                {
+                    "id": "803",
+                    "amount": 2
+                },
+                {
+                    "id": "346",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_reactive_crafting_training_primer",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_reactive_crafting_practice_kit",
+                    "amount": 2
+                },
+                {
+                    "id": "2004",
+                    "amount": 3
+                },
+                {
+                    "id": "2003",
+                    "amount": 2
+                },
+                {
+                    "id": "365",
+                    "amount": 1
+                },
+                {
+                    "id": "193",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_reactive_crafting_Muddy_Waterskin",
+                    "amount": 2
+                },
+                {
+                    "id": "arendeth_reactive_crafting_Sand_Pouch",
+                    "amount": 2
+                },
+                {
+                    "id": "arendeth_reactive_crafting_Salt_Sack",
+                    "amount": 2
+                },
+                {
+                    "id": "arendeth_reactive_crafting_Ember_Pouch",
+                    "amount": 2
+                }
+            ]
+        }
+    ],
+    "history_events": {
+        "begin": "A traveling Field Crafter has arrived to teach mixing materials for different terrain.",
+        "end": "The traveling Field Crafter has moved on The traveling merchant has also moved on."
+    }
+}

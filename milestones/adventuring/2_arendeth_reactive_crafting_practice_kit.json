@@ -1,0 +1,16 @@
+{
+	"id": "arendeth_reactive_crafting_practice_kit_recipe",
+	"name": "Craft Reactive Crafting Practice Kit",
+	"requirements": {
+		"milestones": [],
+		"skill": 2
+	},
+	"rewards": [
+		{
+			"recipe": "arendeth_reactive_crafting_practice_kit"
+		}
+	],
+	"skill_id": "core_2_adventuring",
+	"steps": [],
+	"steps_type": 0
+}

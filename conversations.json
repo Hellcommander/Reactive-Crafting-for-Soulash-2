@@ -1,0 +1,34 @@
+{
+    "conversations": [
+        {
+            "id": "arendeth_reactive_crafting_begin_event_trainer",
+            "type": "begin_conversation",
+            "entities": [
+                "arendeth_reactive_crafting_event_trainer"
+            ],
+            "text": "",
+            "answer_positive": "I teach mixing materials for different terrain. What would you like to practice?",
+            "answer_negative": "I have no time for a lesson right now.",
+            "options": [
+                "core_2_train_1",
+                "core_2_special_locations_1",
+                "core_2_exit_1"
+            ]
+        },
+        {
+            "id": "arendeth_reactive_crafting_begin_event_merchant",
+            "type": "begin_conversation",
+            "entities": [
+                "arendeth_reactive_crafting_event_merchant"
+            ],
+            "text": "",
+            "answer_positive": "I carry gear for the road and supplies for the lessons. Take a look.",
+            "answer_negative": "My goods are packed away for now.",
+            "options": [
+                "core_2_trade_11",
+                "core_2_special_locations_1",
+                "core_2_exit_1"
+            ]
+        }
+    ]
+}

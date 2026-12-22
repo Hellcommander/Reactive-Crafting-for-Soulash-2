@@ -1,0 +1,64 @@
+{
+	"components": [
+		"craftable",
+		"glyph",
+		"item",
+		"minimap_pixel",
+		"name",
+		"position_2d",
+		"stackable",
+		"usable",
+		"value",
+		"weight"
+	],
+	"glyph": {
+		"frames": [
+			{
+				"color": [
+					255,
+					255,
+					255
+				],
+				"delay": 0,
+				"index": 7
+			}
+		],
+		"random_frame_start": false
+	},
+	"item": {
+		"image": 7,
+		"type": 17
+	},
+	"minimap_pixel": [
+		200,
+		160,
+		100
+	],
+	"weight": 0.2,
+	"id": "arendeth_reactive_crafting_practice_kit",
+	"name": "Reactive Crafting Practice Kit",
+	"value": 30,
+	"craftable": {
+		"backgrounds": [],
+		"biomes": [],
+		"magic_slots": 0,
+		"resources": [
+			{
+				"id": "2004",
+				"amount": 2
+			},
+			{
+				"id": "2003",
+				"amount": 1
+			}
+		],
+		"time": 8,
+		"tools": []
+	},
+	"usable": {
+		"ability": "arendeth_reactive_crafting_practice_drill",
+		"recipe": "",
+		"skill_p": ""
+	},
+	"description": "Use this single-use kit to perform a short Reactive Crafting drill. The drill costs 2 stamina, has a 6-turn cooldown, and grants +1% hit chance for 1 turn."
+}
